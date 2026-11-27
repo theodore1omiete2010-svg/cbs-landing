@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+  <title>CloudBotServices — Automate customer conversations & orders</title>
+  <meta name="description" content="CloudBotServices automates customer conversations, order taking, payment links, and FAQs on Telegram, BubbleChat, WhatsApp (beta access), and web chat. Start your 3-day free trial — no credit card required.">
+  <meta property="og:title" content="CloudBotServices">
+  <meta property="og:description" content="Automate customer conversations and orders across the channels your business already uses.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cloudbotservices.com/og-image.jpg">
+  <meta property="og:url" content="https://cloudbotservices.com/index.html">
+  <link rel="canonical" href="https://cloudbotservices.com/index.html" />
+  <link rel="sitemap" href="/sitemap.xml" type="application/xml" title="Sitemap">
+  <link rel="icon" href="favicon.ico" sizes="any" type="image/x-icon">
+
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self'; upgrade-insecure-requests">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CloudBotServices",
+    "url": "https://cloudbotservices.com",
+    "logo": "https://cloudbotservices.com/logo.png",
+    "description": "Automate customer conversations, orders, payments, and FAQs on Telegram, BubbleChat, WhatsApp (beta), and web chat.",
+    "sameAs": [
+      "https://tiktok.com/@cloudbotservices_cbs",
+      "https://instagram.com/cloudbotservices_cbs",
+      "https://linkedin.com/company/cloudbotservices_cbs"
+    ]
+  }
+</script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "CloudBotServices",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "CloudBotServices automates customer conversations, order taking, payment collection, and FAQs across Telegram, BubbleChat, WhatsApp (beta access), and web chat. Includes free 3-day trial.",
+      "offers": {
+        "@type": "Offer",
+        "price": "19.00",
+        "priceCurrency": "USD",
+        "description": "Starter plan starting at $19/month"
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body class="page-loading">
+
+  <div id="pageLoader" class="page-loader" role="status" aria-live="polite" aria-label="Loading CloudBotServices">
+    <div class="page-loader-card">
+      <div class="page-loader-spinner" aria-hidden="true"></div>
+      <div class="page-loader-title">Loading</div>
+      <div class="page-loader-subtitle">Preparing CloudBotServices…</div>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript-warning">
+      <strong>⚠️ JavaScript is disabled.</strong> Some interactive features like the theme toggle, authentication state, pricing calculator, and tutorial controls may not work. Please enable JavaScript for the full experience.
+    </div>
+  </noscript>
+
+  <div id="progressBar"></div>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div id="stickyCta" class="sticky-cta" role="banner" aria-label="Sticky call to action">
+    <span class="sticky-text">🚀 Start your free trial today</span>
+    <a href="../Login page/login.html" class="btn btn-primary">Start free trial</a>
+  </div>
+
+  <nav aria-label="Main navigation">
+    <div class="wrap">
+      <a href="#" class="logo" aria-label="CloudBotServices home">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="280 300 700 150" class="nav-logo" role="img" aria-label="CloudBotServices">
+        <g fill="var(--logo-primary, #0055d4)">
+          <path d="M359.1 322c-2.4.5-6.2 1.9-8.5 3.1-7.8 3.9-19.6 17.3-19.6 22.1 0 .7.9-.5 2-2.7s2.7-4.3 3.5-4.8c.8-.4 1.5-1.4 1.5-2 0-2.4 8.5-9.6 14.5-12.3 5.2-2.3 7.4-2.7 16.1-2.8 10.4-.1 10.3-.1 21.4 5.5 1.9.9 4 2.7 4.6 3.9s1.5 2.1 1.9 2c1-.2 8.5 8.9 8.5 10.4 0 2.5 4.5 10.2 6 10.2 6.1.2 13.6 3 17.1 6.5 1 1 2.2 1.9 2.7 1.9.4 0 1.6 1.6 2.6 3.5 1.1 1.9 2.3 3.5 2.8 3.5.4 0 .8.8.9 1.7 0 1.1.3 1.3.6.6.7-1.9-5.4-9.7-10.4-13.3-3.4-2.5-12.2-6.2-14-6-3.3.3-4.2-.4-5.8-4.8-3.9-10.6-10.8-18.2-20.7-23.1-5.6-2.8-8.1-3.4-15-3.7-4.6-.1-10.3.1-12.7.6"/>
+          <path d="M364 327.7c-4.9.9-11.2 3.4-14.4 5.8-1.8 1.4-3.8 2.5-4.4 2.5s-1.4.9-1.7 2-1 2-1.4 2c-.5 0-1.4 1.3-2.1 3-.7 1.6-1.6 3-2.1 3s-.9 1.2-.9 2.7c0 2.3.4 1.9 2.6-2.5 5.2-10.5 17.4-17.6 29.6-17.3 3.4.1 5.9-.2 5.5-.5-.8-.8-7.4-1.2-10.7-.7m16.6 3.1c9 3.7 14.1 8.7 19.3 18.7 1.1 2.2 2 3.4 2.1 2.7 0-1.3-.9-3.1-5.3-10.4-3.2-5.2-13.8-12.8-17.8-12.7-1.9 0-1.6.3 1.7 1.7m-51 19.7c-.9 2.6-.7 3.2.5 1.2.6-1 .9-2.1.6-2.3-.2-.3-.7.2-1.1 1.1m5.8 3.2c-.8 2-1.1 2.9-1.3 4.2 0 .5-2.6 1.3-5.6 1.6-3 .4-6.9 1.3-8.7 1.9-3.2 1.1-11.8 8.2-11.8 9.6 0 .4 1.7-.8 3.7-2.8 4.9-4.6 10.7-7.2 16.4-7.2 5.4 0 7.5-1.4 8.3-5.8.6-3.5.2-4.2-1-1.5"/>
+          <path d="M323.9 353.4c-.3.3-2 .8-3.8 1.1-4.9.8-8.4 2.9-13.1 7.7s-9.3 14-8.7 17.2q.45 2.55.6-.6c0-1.5.6-3 1.1-3.3.6-.3 1-1.5 1-2.6 0-1 .5-1.9 1-1.9.6 0 1-.8 1-1.8 0-2 6.3-8.2 11.5-11.4 1.7-1 5.1-2.1 7.8-2.4 4.7-.7 7.6-2.4 3.9-2.4-1 0-2.1.2-2.3.4m78.1 4.4c0 1.3 2.7 3.5 3.9 3 .5-.1-.2-1.1-1.5-2.1s-2.4-1.4-2.4-.9m7.2 2c-1 .7-.5.9 1.5.9 1.5 0 4.5.7 6.6 1.6 3 1.4 3.7 1.5 3.7.3 0-.7-1.2-1.6-2.7-1.9-1.6-.3-3.9-.8-5.3-1.2-1.4-.3-3.1-.1-3.8.3m189.5 3.9c-.4.3-.7 1.8-.6 3.2l.1 2.6.7-2.5c.6-2.3 1.2-2.5 6.5-2.7 8-.2 8.4-1.3.4-1.3-3.5 0-6.8.3-7.1.7"/>
+          <path d="M615.6 364.4c1.8.7 3.5 1.9 3.8 2.5.4.6 1.2 1.1 1.9 1.1 2.2 0-2.8-3.9-5.8-4.5l-3-.6zm-190.3 2.9c4.8 4.5 7.6 10.9 7.7 17.2 0 3.7.3 4.6 1 3.5 2.2-3.2-1.8-15.7-6.2-19.6-4.3-3.8-6.3-4.7-2.5-1.1m235.6-.2c-1.1.7-.9.9.8.9 1.2 0 2.4.6 2.6 1.2q.6 1.2.6-.3c.1-2.1-2.1-3-4-1.8m-50 1.9c3.3.8 5.1 2.4 5.1 4.7 0 2.1-4.7 4.5-8.2 4.1-2.9-.3-3.4-.7-4-3.8l-.6-3.5.1 4c.2 3.9.3 4 3.9 4.3 2 .2 5.1-.4 6.8-1.3 2.9-1.5 3.1-2 2.6-4.8-.7-3.7-2.1-4.7-6.1-4.6l-3 .1zm10.9 3.2c-.3 1.8-.8 4.2-1.2 5.3-.8 2-.7 2 .8.1.9-1.1 1.6-3.5 1.6-5.3 0-4.2-.6-4.2-1.2-.1"/>
+          <path d="M598.2 383.7 598 398l9.3-.2 9.2-.2-8.7-.3-8.7-.4-.4-13.7-.3-13.7zm-291.8-9.9c-1.7 1.1-3.8 15.2-2.5 16.5.6.6 1.1 2.1 1.1 3.4s.4 2.3.9 2.3 1.2.8 1.6 1.9c.7 2.2 5 7.1 6.3 7.1.5 0 1.5.6 2.1 1.3 1.6 2 8.7 3.9 15.5 4.2 6.2.3 8.2 1.4 7.3 3.9-.8 2.1-12.4 2.2-17.2.2-1.9-.8-3.5-1.2-3.5-.8 0-.3-.5.1-1.2-.6s-1.9-1.2-2.7-1.2c-1.4 0-1.4.1-.1 1 3.5 2.3 12.4 4.1 18.8 3.8 6.1-.3 6.7-.5 7-2.6.6-4-1.4-5.2-8.8-5.2-18.5 0-30.5-15.7-24.6-32.3.8-2 1.3-3.7 1.2-3.7zm358.6.9c0 1 .6 1.4 2 1 2.5-.6 2.7 1.8.3 3.2-1.5.9-1.5 1-.2 1.1 1.8 0 3.9-1.9 3.9-3.6 0-.7-1.3-1.7-3-2.3-2.5-.8-3-.7-3 .6m-226.2 9.2c.3 9.6.3 9.9-3.2 15.7-6.2 10.6-17.1 16.4-30.8 16.4-5.1 0-5.8-.2-5.8-1.9 0-1.1 1-2.7 2.2-3.5 1.2-.9 1.8-1.6 1.3-1.6-.6 0-2.1.9-3.5 2-2.1 1.6-2.3 2.2-1.4 3.7 1 1.5 2.5 1.8 10 1.7 7.4 0 9.9-.5 14.4-2.6 7-3.3 12.2-8.2 15.4-14.6 2.3-4.4 2.6-6.4 2.6-14.6 0-5.2-.3-9.7-.7-9.9-.5-.3-.7 3.9-.5 9.2m192.8-6.7c-1.9 1.8-3.7 4.4-4.1 5.8-.6 2.4-.5 2.4.7.4 2.7-4.3 5.5-7.2 7.4-7.6 1.3-.2 1.5-.6.7-1.1s-2.6.5-4.7 2.5m9.8-2.5c2.1.3 4.9 1.1 6.1 1.9 5.6 3.7 5.9 13.2.6 18.3-1.8 1.7-2.8 3.1-2.3 3.1.4 0 2.1-1.3 3.7-3 2.2-2.3 2.9-4.1 3.3-8.5.4-5.2.3-5.6-3.1-9-3-3-4.1-3.5-7.8-3.3l-4.4.1zm14.3 0c-1.3 1.2-.7 4.4.8 4.9 1.1.5 1.5 2.2 1.5 6.6 0 5.4 1.9 11.6 3.8 11.9 3.3.7 8.4.4 8.9-.4.4-.6-.6-.8-2.8-.5-1.9.3-4 .3-4.7.1-2.4-.9-4.2-6.2-4.2-12.3 0-4.5-.4-6.2-1.5-6.6-1-.4-1.3-1.3-1-2.5.7-2 .3-2.4-.8-1.2"/>
+          <path d="M642.8 379.7c2 .8 4.4 6.2 3.7 8.4-.4 1.1-2.1 2.9-3.8 4-1.8 1-2.7 1.9-2 1.9s2.7-1 4.6-2.3l3.3-2.3-1.5-5.2c-1.2-4.1-2-5.2-3.6-5.1-1.1 0-1.4.3-.7.6m-8.9 2.1-2.6 1.5 2.4 4.9c1.5 3.2 2.9 4.8 4.1 4.7 1.4-.1 1.5-.2.1-.6-1.7-.4-3.9-4.4-3.9-7 0-.9.7-2.5 1.7-3.5 1.9-2.1 1.7-2.1-1.8 0m-12.4 1.2c1 1.1 2 1.8 2.3 1.5.7-.6-1.8-3.5-3.1-3.5-.5 0-.2.9.8 2m42 1.1c-.4 1.8-.3 3.5.4 4.2.8.8 1.1 0 1.1-3.1 0-5-.6-5.4-1.5-1.1M297 385c0 1.6.4 3 .8 3 .5 0 .7-1.4.4-3-.2-1.7-.6-3-.8-3s-.4 1.3-.4 3m309.5-2c-.4.6 1.1 1 3.8 1 3.1 0 4.9.6 6.1 1.9 1.7 1.9 1.7 2.1-.9 4.6-1.8 1.9-3.3 2.6-5.1 2.2-1.3-.2-2.4 0-2.4.6 0 1.8 7-.1 9-2.5 2.6-3.1 2.5-4.1-1-6.6-3-2.3-8.4-2.9-9.5-1.2m17.6 4.1c-.2 2.8-3.2 7.9-4.6 7.9-.7 0-1.5.7-1.9 1.5-.4 1.3-.2 1.3 1.4.5 3-1.6 6.2-6.8 5.7-9.3-.2-1.2-.5-1.5-.6-.6m-20.7 3.4c.1 1.2.9 2.1 2.1 2.2q2.1.15.3-.3c-.9-.3-1.9-1.3-2.1-2.2q-.45-1.8-.3.3m23.6-1.8c0 1.6 4.1 7.5 4.8 6.9.3-.4.2-1-.4-1.4s-1.4-1.9-1.8-3.5c-.6-2.4-2.6-3.9-2.6-2m-328.8 2.8c0 1.6.2 2.2.5 1.2.2-.9.2-2.3 0-3-.3-.6-.5.1-.5 1.8m133.6 1.1c-1 4.7-7.6 11.9-12.8 14-2.5 1-7 2.1-10 2.5l-5.5.6 5.9.2c6.4.1 15.2-3.1 16.1-6 .3-.9 1.7-2.2 3-2.9 1.4-.7 2.3-1.6 2-1.8-.3-.3.2-1.6 1.1-2.9.8-1.3 1.4-3.4 1.2-4.6-.3-1.8-.5-1.6-1 .9m233.2-2.1c0 .5.4 1.5.8 2.1.9 1.4 5.2 2.5 5.2 1.3 0-.5-.9-.9-2-.9-1 0-2.4-.8-2.9-1.8-.6-.9-1-1.3-1.1-.7m-366 4.9c0 .5 1.3 3 2.9 5.5 3.3 5 10.1 12.1 10.1 10.4 0-.5-1.3-2-2.9-3.2-1.6-1.3-3.2-3.4-3.6-4.8-.3-1.4-.9-2.2-1.3-1.9-.3.4-1.6-1-2.9-3.1s-2.3-3.4-2.3-2.9m334 1.6c0 1.2 6 2.3 9.1 1.7 1.9-.3 1.8-.5-.8-.6-1.7 0-4.3-.5-5.7-1.1-1.6-.6-2.6-.6-2.6 0m-278.7 16.9c-2.9.4-6 1.4-6.9 2.3-1.5 1.5-1.4 1.8 1.7 3.4 2.6 1.4 6.3 1.9 16.2 2.2 15 .5 20.7-.2 23.9-2.8 2.8-2.3 1.5-4.1-3.4-4.8-5.8-.8-26.1-1-31.5-.3m27.2 1.2c4.1.6 7.5 1.5 7.5 2 0 2.1-5.4 3.3-16.4 3.7-11.6.4-21.9-.9-23.2-3-.9-1.4-.2-1.7 5.7-2.7 7.8-1.3 17.7-1.3 26.4 0"/>
+        </g>
+        <g fill="var(--logo-accent, #2E64F0)">
+          <path d="M360.5 322.9c-6.5 1.2-13.7 4.9-18.2 9.4-2.4 2.2-4.3 4.6-4.3 5.2 0 .5-1.1 2-2.5 3.3-1.3 1.3-3.1 4.4-4 7.1-1.7 5.2-3.5 6.6-10 7.6-2.2.4-5.3 1.4-7 2.4-5 2.9-11.5 9.3-11.5 11.3 0 1-.4 1.8-1 1.8-.5 0-1 .8-1 1.8s-.5 2.3-1.1 2.9c-2.1 2.1-1.8 20 .4 18.6.6-.4.8 0 .5.9-.7 1.6 2.5 7.2 3.4 6.2.4-.3.9.5 1.3 1.8.9 2.6 7 8.8 8.9 8.8.6 0 1.7.5 2.4 1.2s1.2.9 1.2.6c0-.4 1.6 0 3.5.8 4.8 2 16.4 1.9 17.2-.2.9-2.5-1.1-3.6-7.3-3.9-6.8-.3-13.9-2.2-15.5-4.2-.6-.7-1.6-1.3-2.1-1.3-1.3 0-5.6-4.9-6.3-7.1-.4-1.1-1.1-1.9-1.6-1.9s-.9-1-.9-2.3-.5-2.8-1.1-3.4c-1.5-1.5.9-15.5 2.8-16.6.7-.4 1.3-1.4 1.3-2.1 0-1.9 8-8.9 11.8-10.2 1.8-.6 5.7-1.5 8.7-1.9 3-.3 5.5-1.1 5.5-1.6 0-1.7.2-2.4 1.6-4.4.8-1.1 1.4-3.2 1.4-4.7 0-1.6.4-2.8.9-2.8s1.4-1.4 2.1-3c.7-1.7 1.6-3 2.1-3 .4 0 1.1-.9 1.4-2s1.1-2 1.7-2 2.6-1.1 4.4-2.5c10-7.6 27.2-7.7 38.6-.1 6.6 4.4 13.8 14.7 13.8 19.8 0 1.9.2 2 1 .8s1-1 1 .8c0 1.6-.4 2.1-1.2 1.6-.7-.4-.5.2.6 1.4 1.4 1.7 3 2.1 6.5 2.1 5.9-.1 11.1 1 11.2 2.5 0 .6 1.9 2.5 4.2 4.1 8.7 6.4 11.7 21.4 5.9 30.2-.8 1.3-1.2 2.3-.9 2.3s-1 1.5-2.9 3.4c-5.4 5.4-10.9 7.6-19 7.6-7.2 0-9.4 1-9.4 4.2 0 1.5.9 1.8 5.8 1.8 13.6 0 24.6-5.8 30.8-16.3 3.2-5.4 3.4-6.4 3.4-14.7 0-9-1-12.9-4.2-16.4-1-1.1-2-2.8-2.4-3.8-.3-1-1-1.8-1.5-1.8s-1.8-.9-2.8-1.9c-3.5-3.5-11-6.3-17.1-6.5-1.5 0-6-7.7-6-10.2 0-1.5-7.5-10.6-8.5-10.4-.4.1-1.3-.8-1.9-2-1-2-2.9-3.2-11.9-7.6-3.4-1.6-16.6-2.6-22.2-1.5m251.2 40.8c-.3.2-3.1.5-6.3.6-7.2.2-7-.2-6.6 18.7l.3 13.9 9.1.3c6.6.2 9.2 0 9.5-1 .3-.6 1.1-1.2 1.8-1.2 1.5 0 4.5-5.4 4.5-8 0-.9-.9-2.5-2.1-3.6-1.6-1.4-1.9-2.6-1.4-4.9 1.8-8.9 1.8-9.4-.6-11.5-2.7-2.1-7.5-4.1-8.2-3.3m3 5.1c.7.4 1.6 2.2 1.9 3.9.5 2.8.3 3.3-2.6 4.8-1.7.9-4.8 1.5-6.8 1.3-3.6-.3-3.7-.4-3.7-4.3 0-3.2.5-4.2 2.5-5.2 2.8-1.4 6.9-1.7 8.7-.5m1.3 15.4c3.5 2.6 3.6 3.5.9 6.8-1.7 1.9-3.1 2.5-6.3 2.5-6.6-.1-7.6-.8-7.6-5.9 0-3.5.3-4.4 1.4-4 .8.3 1.7.1 2.1-.5 1.1-1.8 6.4-1.2 9.5 1.1m43.3-14.8c.3.7-.3 2.6-1.4 4.2-2.2 3.4-2.4 4.8-.5 4.1 1-.4 1.3 1.1 1.5 6.5.2 7.2 1.9 12.1 4.4 13.1 2.2.8 6.7-.4 6.7-1.9 0-.8-.8-1.4-1.8-1.4-2.4 0-5.5-7-4.6-10.5.3-1.4 1.7-3.3 3-4.2 3-1.9 3.2-4.3.4-3.6-1.6.4-2 0-2-2 0-4.1-1-5.7-3.7-5.7-1.7 0-2.3.4-2 1.4m-23.7 6.3c-2.5.6-5.7 4.6-7.2 8.6-.9 2.5-.8 3.4.2 4.5.8.7 1.4 2.1 1.4 3.1 0 2.4 6.9 6.1 11.4 6.1 9.5 0 14.2-13.9 6.9-20.6-2.6-2.4-7.5-3-12.7-1.7m11.5 8.5 1.5 5.2-3.3 2.3c-5.1 3.5-8.8 2.3-11.7-3.7l-2.3-4.7 3.1-1.6c2.8-1.5 5.6-2.2 9.6-2.6 1.1-.1 2.1 1.6 3.1 5.1"/>
+          <path d="M355.1 415.1c-5.9 1-6.6 1.3-5.7 2.7 2.8 4.6 39.6 3.9 39.6-.7 0-2.4-23.2-3.8-33.9-2"/>
+        </g>
+        <path fill="var(--logo-fill, #0E1B2C)" d="M365.3 345.2c-5 2.4-2.6 9.8 3.4 10 5.9.2 8.3-5.2 4.1-9.2-2.4-2.2-4.2-2.4-7.5-.8m.7 16.4c0 1.9.5 2.4 2.5 2.4 1.8 0 2.5-.5 2.5-1.9 0-1.2-.9-2-2.5-2.3-2.1-.4-2.5-.1-2.5 1.8m102.8 2.1c-1 .2-1.8.8-1.8 1.2s-1.1 1.3-2.5 1.9c-3 1.4-7.5 10-7.5 14.4 0 4.2 3.5 10.3 8 13.9 3 2.4 4.5 2.9 10.2 3 6 .2 7.3-.2 10.8-2.6l4.1-2.8-2.8-2.3c-2.4-1.9-3-2-4.4-.8-3.2 2.8-7.4 3.6-11.2 2-4.7-1.9-7-5.7-7-11.3 0-4 .4-5 3.6-8 4.3-3.9 8.5-4.3 13.6-1.2 3 1.8 3.5 1.9 5.7.4 2.5-1.6 2.3-3.9-.4-4.9-.9-.4-2.8-1.3-4.2-2.1-2.3-1.4-10.3-1.8-14.2-.8m25.2 16.8V398h7v-16.9c0-16.6 0-16.9-2.2-17.5-4.9-1.3-4.8-1.6-4.8 16.9m187.5-16.3c-4.4 2.6-5.8 4.7-5.8 8.8 0 3.5.6 4.6 3.4 7 1.9 1.5 3.7 2.6 4 2.4 1-.6 7.2 1.7 9.2 3.4 5.1 4.4-3 9.5-9.6 6.1-1.2-.7-2.4-1.5-2.7-2-.3-.4-1.5.3-2.6 1.6l-2.1 2.3 2.8 2.1c3.9 2.9 15.3 2.9 18.7.1 2.8-2.3 4.4-7.4 3.2-10.3-1.2-3.1-4.8-6.7-6.8-6.7-.9 0-3.6-.7-5.9-1.6-3.2-1.3-4.3-2.2-4.3-3.8 0-4.5 4.8-6 10.2-3.2 2.5 1.3 2.8 1.3 4.3-1.1.9-1.3 1.5-2.5 1.3-2.6s-1.7-1-3.5-2c-3.5-1.9-10.8-2.2-13.8-.5m93.2-.6c-.4.4-.7 2-.7 3.5 0 2 .6 2.8 2.5 3.1 3.3.7 6.4-2.6 4.9-5-1.2-1.8-5.5-2.8-6.7-1.6M582 370v6.2l-2.7-.8c-10.5-3.1-18.3 3.1-16.4 13.1.5 2.6 1.8 5.7 2.9 6.8 2.7 2.6 9.8 3.7 13.2 2 1.5-.8 2.6-.9 2.8-.3s1.6 1 3.1 1c2.7 0 2.8-.2 3.3-5.8.3-3.1.5-10.7.4-16.7l-.1-11-3.2-.3-3.3-.3zm-2.2 10.6c3.3 2.3 3.1 8.6-.5 11.3-3 2.4-5.8 2-8.6-1.2-2-2.3-1.8-7.6.4-10.3 1.5-1.9 5.9-1.8 8.7.2m-230.3-10.4c-5.3 1.7-7 5.2-7.4 15.1-.5 13.9 1 18.3 7.3 20.7 1.5.5 10.4 1 19.7 1 18.9 0 21.5-.6 24.9-6.3 2.7-4.3 2.8-19.5.2-24.7-2.9-6-6.3-6.9-25.2-6.8-9.1 0-17.8.4-19.5 1m9.6 13.5c2 1.2 2.9 2.4 2.7 3.7-.4 2.6-2.5 3.2-3.2.8-.5-1.4-1.3-1.8-3.1-1.4-1.4.2-2.5 1.1-2.5 1.9 0 2.2-2.5 1-2.8-1.4-.2-1.3.6-2.7 2-3.7 2.8-2 3.3-2 6.9.1m27.5.7c1.6 2.2 1.9 5.6.5 5.6-.5 0-1.1-.7-1.5-1.5-.3-.9-1.8-1.5-3.6-1.5s-3.3.6-3.6 1.5c-.4.8-1 1.5-1.5 1.5-1.2 0-1.1-2.2 0-5.2.7-1.9 1.6-2.4 4.6-2.3 2.4 0 4.1.7 5.1 1.9m-9.6 11.2c0 1.6-.8 2.3-3.1 2.8-7.5 1.5-13.9-.3-12.7-3.5.4-1 2.6-1.4 8.2-1.4 7.1 0 7.6.1 7.6 2.1m133.3-19.3c-6.8 5.4-6.9 13.7-.4 19.1 2.6 2.1 3.4 2.4 9.1 2.7 9.6.6 15.7-11.6 9.4-19-4.2-5-13.5-6.4-18.1-2.8m11.5 3.6c1.9 1.1 2.7 8.3 1.3 11-1.8 3.2-7.3 2.9-10.1-.6-4.6-5.9 2.5-14.4 8.8-10.4m189.5-4.9c-4.5 1-6.1 2.6-7.3 7.1-1.4 5.1-.4 10.2 2.6 13 3.1 2.9 11.4 4.1 15.2 2.2 3.5-1.9 3.5-1.8 2.2-4.2-1-2-1.3-2-3.3-.6-2.9 2-7 1.9-9-.3-3.2-3.5-2.1-4.2 6.8-4.2 8 0 8.5-.1 8.5-2.1 0-2.9-2.9-8.8-4.9-9.8-2.7-1.4-7.4-1.9-10.8-1.1m6.9 4.7c3.3 2.9 2.2 4.3-3.2 4.3s-6.2-1-3.3-4.2c2-2.2 4.1-2.3 6.5-.1m21.6-4.3c-1.6.8-2.8 1.1-2.8.5 0-.5-1.6-.9-3.5-.9H730v23h7.1l-.3-7.1c-.3-6.4-.1-7.3 2.1-9 1.3-1 3.2-1.9 4.3-1.9 1.5 0 1.9-.6 1.6-2.7-.4-3.3-1.5-3.7-5-1.9m53.6-.5c-6.6 1.6-10 8.9-7.5 16.3 1.5 4.4 5.6 6.8 11.8 6.8 6.9-.1 10.3-3.1 6.8-6-1.2-1-1.9-1-2.7-.2-.7.7-2.6 1.2-4.4 1.2-5.8 0-8.5-7.7-4.1-11.7 2.4-2.3 5-2.4 8.3-.6 2.3 1.3 4.4.1 4.4-2.4 0-2.6-7.4-4.6-12.6-3.4m23.9.1c-4.5 1-6.1 2.6-7.4 7-1.6 5.4-.4 10.4 3.2 13.4 5.8 4.9 19.7 2.8 16.8-2.6-1-1.8-1.2-1.8-3.5-.3-3.9 2.5-10.4.6-10.4-3.1 0-1.1 1.9-1.4 8.5-1.4 9.6 0 10.1-.6 6.9-7.3-2.5-5.2-7.6-7.3-14.1-5.7m7.1 5.2c2.4 3.4 2 3.8-3.4 3.8s-6.5-1.4-3.4-4.4c2.2-2.2 5-2 6.8.6m16-5.1c-2.1.6-3.6 1.9-4.4 3.8-1.6 4 .2 6.7 6.5 9 3.5 1.3 5 2.4 5 3.7 0 2.5-4.8 3.1-8 1-2-1.3-2.5-1.4-3.5 0-1 1.2-.9 1.8.5 3.4s3.1 2 7.6 2c5.1 0 6-.3 7.9-2.7 3.6-4.6 1.4-9-6-11.4-4.6-1.5-5.6-2.5-4.1-4.3 1.3-1.6 5.6-1.5 7.3.2.8.8 1.5.6 2.6-.4 1.3-1.3 1.3-1.7.1-2.9-1.9-1.8-7.8-2.5-11.5-1.4M535 384.2c.1 11.5 1.4 13.8 8.1 13.8 2.5 0 5-.7 6.1-1.7 1.7-1.5 1.8-1.5 1.8 0 0 1.3.9 1.7 3.5 1.7h3.5v-23h-7v7.8c0 8.2-.9 10.2-4.5 10.2s-4.5-2-4.5-10.2V375h-7zm212-8.3c0 1.1 6.3 17.1 7.9 20.1.8 1.4 4.3 2.1 6.8 1.2.7-.2 2.1-2.9 3.3-5.9 1.1-3 2.6-6.7 3.4-8.1.7-1.5 1.6-3.9 2-5.5.6-2.5.4-2.7-2.7-2.7-3.3 0-3.4.1-5.6 7.5-1.3 4.1-2.7 7.5-3.1 7.5s-1.8-3.4-3.1-7.5c-2.3-7.3-2.5-7.5-5.6-7.5-1.8 0-3.3.4-3.3.9m27 10.6V398h7v-23h-7zm-440.8-4.9c-1.8 1.2-2.2 2.5-2.2 6.9 0 5.4 1.6 8.5 4.5 8.5 1.7 0 2.5-3.2 2.5-10.8 0-6.7-.8-7.5-4.8-4.6m66.8 6.8c0 7.5.2 8.6 1.8 8.6 3.7 0 4.7-1.7 4.7-7.9 0-6.3-.6-7.4-4.2-8.6-2.3-.6-2.3-.5-2.3 7.9"/>
+      </svg>
+      </a>
+
+      <div class="navlinks">
+        <a href="#how-it-works">How it works</a>
+        <a href="#how-it-works">Get started</a>
+        <a href="#who-its-for">Who it's for</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#product-demo">Product demo</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div class="nav-actions">
+        <div id="authActions">
+          <div class="auth-buttons">
+            <a href="../Login page/login.html" class="btn btn-ghost">Log in</a>
+            <a href="../Signup page/Signup.html" class="btn btn-primary">Sign up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="main-content" tabindex="-1">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Business automation platform</div>
+        <h1>Turn every customer conversation into a sale — automatically.</h1>
+        <p class="sub">CloudBotServices answers customers, takes orders, shares payment links, and handles FAQs around the clock — so you save time, respond faster, and never miss an opportunity. Start free with no credit card required.</p>
+        <div class="hero-actions">
+          <a href="../Login page/login.html" class="btn btn-primary" id="heroCta">Start your 3-day free trial</a>
+          <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+        </div>
+        <div class="hero-note">No credit card required to start.</div>
+      </div>
+    </div>
+  </header>
+
+  <section id="how-it-works" class="fade-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How it works</div>
+        <h2>From sign-up to your first automated conversation</h2>
+        <p>Follow the guided path from creating your account to testing your bot and choosing a paid plan when your 3-day trial ends.</p>
+      </div>
+
+      <div class="how-progress-wrap" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="7" aria-label="Tutorial progress">
+        <div class="how-progress-track">
+          <div class="how-progress-fill" id="howProgressFill"></div>
+        </div>
+        <span class="how-progress-label" id="howProgressLabel">Step 1 of 4</span>
+      </div>
+
+      <div class="how-carousel" id="howCarousel" aria-label="Tutorial slides" role="region">
+        <div class="how-track" id="howTrack" aria-live="polite" aria-atomic="true">
+        </div>
+        <button class="how-arrow prev" id="howPrev" aria-label="Previous step">‹</button>
+        <button class="how-arrow next" id="howNext" aria-label="Next step">›</button>
+        <button class="how-play-toggle" id="howPlayToggle" aria-label="Pause auto-play" title="Pause auto-advance">
+          <span id="howPlayIconWrap">
+            <svg viewBox="0 0 24 24" id="howPlaySvg" aria-hidden="true">
+              <polygon points="5,3 19,12 5,21" />
+            </svg>
+          </span>
+        </button>
+        <div class="how-controls">
+          <div class="how-dots" id="howDots"></div>
+          <button class="how-view-all-btn" id="howViewAllBtn" aria-expanded="false">
+            <span id="howViewAllLabel">View all</span>
+            <span class="how-view-all-icon" id="howViewAllIcon">▼</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="how-all-steps" id="howAllSteps" hidden>
+        <div class="how-all-grid" id="howAllGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="platforms" class="fade-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Supported platforms</div>
+        <h2>One bot, every channel</h2>
+        <p>Available on Telegram and BubbleChat today. WhatsApp is in beta access with a limited rollout. More channels are on the roadmap.</p>
+      </div>
+      <div class="platforms-strip" role="list" aria-label="Supported messaging platforms">
+
+        <!-- SUPPORTED -->
+        <div class="platform-strip-item" role="listitem" tabindex="0" data-status="supported" data-platform="telegram">
+          <div class="platform-strip-icon" role="img" aria-label="Telegram">
+            <svg xmlns="http://www.w3.org/2000/svg" aria-label="Telegram" role="img" viewBox="0 0 512 512"><rect width="512" height="512" rx="15%" fill="#37aee2"/><path fill="#c8daea" d="M199 404c-11 0-10-4-13-14l-32-105 245-144"/><path fill="#a9c9dd" d="M199 404c7 0 11-4 16-8l45-43-56-34"/><path fill="#f6fbfe" d="M204 319l135 99c14 9 26 4 30-14l55-258c5-22-9-32-24-25L79 245c-21 8-21 21-4 26l83 26 190-121c9-5 17-3 11 4"/></svg>
+          </div>
+          <div class="platform-strip-name">Telegram</div>
+          <div class="platform-strip-description">Broadcasts &amp; direct chats</div>
+          <div class="platform-strip-status supported">Supported</div>
+        </div>
+
+        <div class="platform-strip-item" role="listitem" tabindex="0" data-status="supported" data-platform="bubble">
+          <div class="platform-strip-icon" role="img" aria-label="Bubble-Webchat">
+            <svg width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" version="1.1"><g transform="translate(0 -1028.4)"><path d="m5 1031.4c-2.2091 0-4 1.8-4 4v8c0 2.2 1.7909 4 4 4h0.1562v4.8l5.9058-4.8h7.938c2.209 0 4-1.8 4-4v-8c0-2.2-1.791-4-4-4h-14z" fill="#27ae60"/><path d="m4.9375 1030.4c-2.2091 0-4 1.8-4 4v8c0 2.2 1.7909 4 4 4h0.1563v4.8l5.9062-4.8h7.938c2.209 0 4-1.8 4-4v-8c0-2.2-1.791-4-4-4h-14z" fill="#2ecc71"/><path d="m6 1037.4c-1.1046 0-2 0.9-2 2s0.8954 2 2 2 2-0.9 2-2-0.8954-2-2-2zm6 0c-1.105 0-2 0.9-2 2s0.895 2 2 2 2-0.9 2-2-0.895-2-2-2zm6 0c-1.105 0-2 0.9-2 2s0.895 2 2 2 2-0.9 2-2-0.895-2-2-2z" fill="#27ae60"/><path d="m6 1036.4c-1.1046 0-2 0.9-2 2s0.8954 2 2 2 2-0.9 2-2-0.8954-2-2-2zm6 0c-1.105 0-2 0.9-2 2s0.895 2 2 2 2-0.9 2-2-0.895-2-2-2zm6 0c-1.105 0-2 0.9-2 2s0.895 2 2 2 2-0.9 2-2-0.895-2-2-2z" fill="#ecf0f1"/></g></svg>
+          </div>
+          <div class="platform-strip-name">BubbleChat</div>
+          <div class="platform-strip-description">Our own web-based chat platform</div>
+          <div class="platform-strip-status supported">Supported</div>
+        </div>
+
+        <!-- BETA -->
+        <div class="platform-strip-item" role="listitem" tabindex="0" data-status="beta" data-platform="whatsapp">
+          <div class="platform-strip-icon" role="img" aria-label="WhatsApp">
+            <svg width="800px" height="800px" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g transform="translate(-700.000000, -360.000000)" fill="#67C15E"><path d="M723.993033,360 C710.762252,360 700,370.765287 700,383.999801 C700,389.248451 701.692661,394.116025 704.570026,398.066947 L701.579605,406.983798 L710.804449,404.035539 C714.598605,406.546975 719.126434,408 724.006967,408 C737.237748,408 748,397.234315 748,384.000199 C748,370.765685 737.237748,360.000398 724.006967,360.000398 L723.993033,360.000398 L723.993033,360 Z M717.29285,372.190836 C716.827488,371.07628 716.474784,371.034071 715.769774,371.005401 C715.529728,370.991464 715.262214,370.977527 714.96564,370.977527 C714.04845,370.977527 713.089462,371.245514 712.511043,371.838033 C711.806033,372.557577 710.056843,374.23638 710.056843,377.679202 C710.056843,381.122023 712.567571,384.451756 712.905944,384.917648 C713.258648,385.382743 717.800808,392.55031 724.853297,395.471492 C730.368379,397.757149 732.00491,397.545307 733.260074,397.27732 C735.093658,396.882308 737.393002,395.527239 737.971421,393.891043 C738.54984,392.25405 738.54984,390.857171 738.380255,390.560912 C738.211068,390.264652 737.745308,390.095816 737.040298,389.742615 C736.335288,389.389811 732.90737,387.696673 732.25849,387.470894 C731.623543,387.231179 731.017259,387.315995 730.537963,387.99333 C729.860819,388.938653 729.198006,389.89831 728.661785,390.476494 C728.238619,390.928051 727.547144,390.984595 726.969123,390.744481 C726.193254,390.420348 724.021298,389.657798 721.340985,387.273388 C719.267356,385.42535 717.856938,383.125756 717.448104,382.434484 C717.038871,381.729275 717.405907,381.319529 717.729948,380.938852 C718.082653,380.501232 718.421026,380.191036 718.77373,379.781688 C719.126434,379.372738 719.323884,379.160897 719.549599,378.681068 C719.789645,378.215575 719.62006,377.735746 719.450874,377.382942 C719.281687,377.030139 717.871269,373.587317 717.29285,372.190836 Z"/></g></g></svg>
+          </div>
+          <div class="platform-strip-name">WhatsApp</div>
+          <div class="platform-strip-description">Direct customer messaging</div>
+          <div class="platform-strip-status beta">Beta access</div>
+        </div>
+
+        <!-- COMING SOON -->
+        <div class="platform-strip-item" role="listitem" tabindex="0" data-status="coming" data-platform="facebook">
+          <div class="platform-strip-icon" role="img" aria-label="Facebook">
+            <svg width="800px" height="800px" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="28" height="28" rx="6" fill="#1877F2"/><path d="M20.5 11.5h-2.5c-0.6 0-1 0.4-1 1v3h3.5l-0.5 3.5H17V27h-3.5V19H11v-3.5h2.5V12c0-2.8 2.2-5 5-5h2.5v3.5h-0.5z" fill="#FFFFFF"/></svg>
+          </div>
+          <div class="platform-strip-name">Facebook</div>
+          <div class="platform-strip-description">Social customer engagement</div>
+          <div class="platform-strip-status coming-soon">Coming soon</div>
+        </div>
+
+        <div class="platform-strip-item" role="listitem" tabindex="0" data-status="coming" data-platform="messenger">
+          <div class="platform-strip-icon" role="img" aria-label="Messenger">
+            <svg width="800px" height="800px" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><g><path fill="#1F6BF6" d="M50.036,3.524C7.432,2.887-12.163,54.113,18.155,81.96c0.757,0.682,1.215,1.627,1.253,2.646l0.253,8.267 c0.084,2.637,2.806,4.349,5.218,3.292l9.221-4.068c0.785-0.346,1.655-0.411,2.478-0.187c29.354,8.399,60.495-12.198,59.936-43.3 C96.515,22.705,76.221,3.524,50.036,3.524z M78.529,37.963L64.589,60.077c-2.215,3.514-6.97,4.392-10.293,1.9l-11.086-8.317 c-1.022-0.764-2.416-0.754-3.428,0.01L24.809,65.033c-1.995,1.518-4.612-0.879-3.266-2.998L35.485,39.92 c2.215-3.514,6.97-4.392,10.293-1.9l11.086,8.317c1.022,0.764,2.416,0.754,3.428-0.01l14.972-11.363 C77.26,33.447,79.876,35.843,78.529,37.963z"/></g></svg>
+          </div>
+          <div class="platform-strip-name">Messenger</div>
+          <div class="platform-strip-description">Fast conversational support</div>
+          <div class="platform-strip-status coming-soon">Coming soon</div>
+        </div>
+
+        <div class="platform-strip-item" role="listitem" tabindex="0" data-status="coming" data-platform="instagram">
+          <div class="platform-strip-icon" role="img" aria-label="Instagram">
+            <svg width="800px" height="800px" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="28" height="28" rx="6" fill="url(#ig0)"/><rect x="2" y="2" width="28" height="28" rx="6" fill="url(#ig1)"/><rect x="2" y="2" width="28" height="28" rx="6" fill="url(#ig2)"/><path d="M23 10.5C23 11.3284 22.3284 12 21.5 12C20.6716 12 20 11.3284 20 10.5C20 9.67157 20.6716 9 21.5 9C22.3284 9 23 9.67157 23 10.5Z" fill="white"/><path fill-rule="evenodd" clip-rule="evenodd" d="M16 21C18.7614 21 21 18.7614 21 16C21 13.2386 18.7614 11 16 11C13.2386 11 11 13.2386 11 16C11 18.7614 13.2386 21 16 21ZM16 19C17.6569 19 19 17.6569 19 16C19 14.3431 17.6569 13 16 13C14.3431 13 13 14.3431 13 16C13 17.6569 14.3431 19 16 19Z" fill="white"/><path fill-rule="evenodd" clip-rule="evenodd" d="M6 15.6C6 12.2397 6 10.5595 6.65396 9.27606C7.2292 8.14708 8.14708 7.2292 9.27606 6.65396C10.5595 6 12.2397 6 15.6 6H16.4C19.7603 6 21.4405 6 22.7239 6.65396C23.8529 7.2292 24.7708 8.14708 25.346 9.27606C26 10.5595 26 12.2397 26 15.6V16.4C26 19.7603 26 21.4405 25.346 22.7239C24.7708 23.8529 23.8529 24.7708 22.7239 25.346C21.4405 26 19.7603 26 16.4 26H15.6C12.2397 26 10.5595 26 9.27606 25.346C8.14708 24.7708 7.2292 23.8529 6.65396 22.7239C6 21.4405 6 19.7603 6 16.4V15.6ZM15.6 8H16.4C18.1132 8 19.2777 8.00156 20.1779 8.0751C21.0548 8.14674 21.5032 8.27659 21.816 8.43597C22.5686 8.81947 23.1805 9.43139 23.564 10.184C23.7234 10.4968 23.8533 10.9452 23.9249 11.8221C23.9984 12.7223 24 13.8868 24 15.6V16.4C24 18.1132 23.9984 19.2777 23.9249 20.1779C23.8533 21.0548 23.7234 21.5032 23.564 21.816C23.1805 22.5686 22.5686 23.1805 21.816 23.564C21.5032 23.7234 21.0548 23.8533 20.1779 23.9249C19.2777 23.9984 18.1132 24 16.4 24H15.6C13.8868 24 12.7223 23.9984 11.8221 23.9249C10.9452 23.8533 10.4968 23.7234 10.184 23.564C9.43139 23.1805 8.81947 22.5686 8.43597 21.816C8.27659 21.5032 8.14674 21.0548 8.0751 20.1779C8.00156 19.2777 8 18.1132 8 16.4V15.6C8 13.8868 8.00156 12.7223 8.0751 11.8221C8.14674 10.9452 8.27659 10.4968 8.43597 10.184C8.81947 9.43139 9.43139 8.81947 10.184 8.43597C10.4968 8.27659 10.9452 8.14674 11.8221 8.0751C12.7223 8.00156 13.8868 8 15.6 8Z" fill="white"/><defs><radialGradient id="ig0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(12 23) rotate(-55.3758) scale(25.5196)"><stop stop-color="#B13589"/><stop offset="0.79309" stop-color="#C62F94"/><stop offset="1" stop-color="#8A3AC8"/></radialGradient><radialGradient id="ig1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11 31) rotate(-65.1363) scale(22.5942)"><stop stop-color="#E0E8B7"/><stop offset="0.444662" stop-color="#FB8A2E"/><stop offset="0.71474" stop-color="#E2425C"/><stop offset="1" stop-color="#E2425C" stop-opacity="0"/></radialGradient><radialGradient id="ig2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.500002 3) rotate(-8.1301) scale(38.8909 8.31836)"><stop offset="0.156701" stop-color="#406ADC"/><stop offset="0.467799" stop-color="#6A45BE"/><stop offset="1" stop-color="#6A45BE" stop-opacity="0"/></radialGradient></defs></svg>
+          </div>
+          <div class="platform-strip-name">Instagram</div>
+          <div class="platform-strip-description">Social discovery &amp; DMs</div>
+          <div class="platform-strip-status coming-soon">Coming soon</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="who-its-for" class="fade-section who-its-for-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Who it's for</div>
+        <h2>Built for food businesses</h2>
+        <p>Restaurants, cafés, and food vendors use CloudBotServices to answer recurring questions, capture orders, and keep busy service periods moving without leaving customers waiting.</p>
+      </div>
+      <div class="industry-grid industry-grid-single" aria-label="Business industry">
+        <article class="industry-card">
+          <span class="industry-code">FOOD</span>
+          <h3>Restaurants & food vendors</h3>
+          <p>Share menus, answer common questions, capture orders, and keep busy service periods moving without leaving customers waiting.</p>
+        </article>
+      </div>
+      <p class="category-interest-note">
+        <a href="#category-interest" id="openCategoryInterestModal">Can't find your business category?</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="what-it-automates" class="fade-section what-it-automates-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">What it automates</div>
+        <h2>The tasks that eat your day</h2>
+        <p>CloudBotServices handles repeatable customer-service and sales tasks so your team can spend more time on the conversations that need a human.</p>
+      </div>
+      <div class="automation-grid" aria-label="Automation capabilities">
+        <article class="automation-card">
+          <span class="automation-code">Q&amp;A</span>
+          <h3>Answers questions</h3>
+          <p>Hours, pricing, availability, policies, and other routine questions get answered quickly, day or night.</p>
+        </article>
+        <article class="automation-card">
+          <span class="automation-code">ORD</span>
+          <h3>Takes orders</h3>
+          <p>Customers can browse your offerings, provide order details, and move through the ordering flow in chat.</p>
+        </article>
+        <article class="automation-card">
+          <span class="automation-code">PAY</span>
+          <h3>Sends payment links</h3>
+          <p>When a payment is needed, the bot can provide the configured payment link and keep the customer moving toward confirmation.</p>
+        </article>
+        <article class="automation-card">
+          <span class="automation-code">LEAD</span>
+          <h3>Captures leads</h3>
+          <p>Interested customers are captured with the details your business needs for follow-up and sales.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="product-demo" class="fade-section product-demo-section">
+    <div class="wrap">
+      <div class="section-head product-demo-head">
+        <div class="eyebrow">Product demo</div>
+        <h2>See CloudBotServices in action</h2>
+        <p>Explore the workspace built to help you configure, manage, and monitor customer automation.</p>
+      </div>
+
+      <div class="demo-browser" id="chatVideoPlaceholder" role="img" aria-label="CloudBotServices product demo video">
+        <div class="demo-browser-chrome">
+          <span class="demo-browser-dot" aria-hidden="true"></span>
+          <span class="demo-browser-dot" aria-hidden="true"></span>
+          <span class="demo-browser-dot" aria-hidden="true"></span>
+          <span class="demo-browser-title">CloudBotServices</span>
+        </div>
+        <div class="demo-browser-screen">
+          <video
+            id="chatDemoVideo"
+            class="demo-browser-video"
+            poster="Assets/product-demo-poster.jpg"
+            preload="metadata"
+            muted
+            autoplay
+            loop
+            playsinline
+            disablePictureInPicture
+            controlsList="nodownload noplaybackrate nofullscreen"
+            aria-hidden="true"
+            tabindex="-1"
+          >
+            <source src="Assets/product-demo.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+
+      <div class="product-demo-grid" aria-label="CloudBotServices product views">
+        <article class="product-demo-card">
+          <div class="product-demo-media" role="img" aria-label="Dashboard product view"><img class="product-demo-image" src="Assets/demo-01-dashboard.jpg" alt="Dashboard product view" width="920" height="518" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="product-demo-content">
+            <span class="product-demo-code">01 · OVERVIEW</span>
+            <h3>Dashboard</h3>
+            <p>A clear view of activity, orders, conversations, and the key signals available to your business.</p>
+          </div>
+        </article>
+        <article class="product-demo-card">
+          <div class="product-demo-media" role="img" aria-label="Bot Builder product view"><img class="product-demo-image" src="Assets/demo-02-bot-builder.jpg" alt="Bot Builder product view" width="920" height="518" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="product-demo-content">
+            <span class="product-demo-code">02 · BUILD</span>
+            <h3>Bot Builder</h3>
+            <p>Configure your assistant, business information, conversation behavior, and supported workflows.</p>
+          </div>
+        </article>
+        <article class="product-demo-card">
+          <div class="product-demo-media" role="img" aria-label="Conversations product view"><img class="product-demo-image" src="Assets/demo-03-conversations.jpg" alt="Conversations product view" width="920" height="518" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="product-demo-content">
+            <span class="product-demo-code">03 · CONVERSATIONS</span>
+            <h3>Conversations</h3>
+            <p>Review customer interactions and keep track of automated conversations and human handoffs.</p>
+          </div>
+        </article>
+        <article class="product-demo-card">
+          <div class="product-demo-media" role="img" aria-label="Orders product view"><img class="product-demo-image" src="Assets/demo-04-orders.jpg" alt="Orders product view" width="920" height="518" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="product-demo-content">
+            <span class="product-demo-code">04 · SALES</span>
+            <h3>Orders</h3>
+            <p>Keep order information organized and follow the customer journey from conversation to order.</p>
+          </div>
+        </article>
+        <article class="product-demo-card">
+          <div class="product-demo-media" role="img" aria-label="Analytics product view"><img class="product-demo-image" src="Assets/demo-05-analytics.jpg" alt="Analytics product view" width="920" height="518" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="product-demo-content">
+            <span class="product-demo-code">05 · INSIGHTS</span>
+            <h3>Analytics</h3>
+            <p>Monitor conversation activity and the business metrics exposed by your available analytics tools.</p>
+          </div>
+        </article>
+        <article class="product-demo-card">
+          <div class="product-demo-media" role="img" aria-label="Integrations &amp; settings product view"><img class="product-demo-image" src="Assets/demo-06-settings.jpg" alt="Integrations and settings product view" width="920" height="518" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="product-demo-content">
+            <span class="product-demo-code">06 · CONFIGURE</span>
+            <h3>Integrations & settings</h3>
+            <p>Manage available channels, account preferences, billing, and other configuration.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="product-roadmap" class="fade-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Product roadmap</div>
+        <h2>More capabilities are on the way</h2>
+        <p>CloudBotServices is focused on the supported core experience today. These capabilities are planned for future releases and are not included in current plan promises.</p>
+      </div>
+
+      <div class="roadmap-grid" aria-label="CloudBotServices product roadmap">
+        <article class="roadmap-card roadmap-now">
+          <div class="roadmap-card-top">
+            <div>
+              <span class="roadmap-kicker">AVAILABLE NOW</span>
+              <h3>Core automation</h3>
+            </div>
+            <span class="roadmap-status supported"><span class="status-dot"></span>Supported</span>
+          </div>
+          <p class="roadmap-card-intro">The core experience you can use today to automate customer conversations and move enquiries toward sales.</p>
+          <ul class="roadmap-list">
+            <li><span class="roadmap-check">✓</span>Telegram automation</li>
+            <li><span class="roadmap-check">✓</span>BubbleChat (our own platform)</li>
+            <li><span class="roadmap-check">✓</span>FAQs, orders &amp; payment links</li>
+            <li><span class="roadmap-check">✓</span>Human handoff &amp; analytics</li>
+          </ul>
+        </article>
+
+        <article class="roadmap-card roadmap-beta">
+          <div class="roadmap-card-top">
+            <div>
+              <span class="roadmap-kicker">BETA ACCESS</span>
+              <h3>Early rollout</h3>
+            </div>
+            <span class="roadmap-status beta"><span class="status-dot"></span>Beta</span>
+          </div>
+          <p class="roadmap-card-intro">Currently rolling out to a limited set of businesses. Access expands as we validate reliability and gather feedback.</p>
+          <ul class="roadmap-list">
+            <li><span class="roadmap-icon">🧪</span>WhatsApp (beta)</li>
+          </ul>
+        </article>
+
+        <article class="roadmap-card roadmap-next">
+          <div class="roadmap-card-top">
+            <div>
+              <span class="roadmap-kicker">NEXT UP</span>
+              <h3>Social channels</h3>
+            </div>
+            <span class="roadmap-status coming"><span class="status-dot"></span>Coming soon</span>
+          </div>
+          <p class="roadmap-card-intro">Expand your automated reach to the social channels customers already use to discover and message businesses.</p>
+          <ul class="roadmap-list">
+            <li><span class="roadmap-icon">→</span>Facebook</li>
+            <li><span class="roadmap-icon">→</span>Messenger</li>
+            <li><span class="roadmap-icon">→</span>Instagram</li>
+          </ul>
+        </article>
+
+        <article class="roadmap-card roadmap-next">
+          <div class="roadmap-card-top">
+            <div>
+              <span class="roadmap-kicker">IN DEVELOPMENT</span>
+              <h3>Creative tools</h3>
+            </div>
+            <span class="roadmap-status coming"><span class="status-dot"></span>Coming soon</span>
+          </div>
+          <p class="roadmap-card-intro">Create more of the content that helps your business attract attention and start conversations.</p>
+          <ul class="roadmap-list">
+            <li><span class="roadmap-icon">→</span>Flyer creation</li>
+            <li><span class="roadmap-icon">→</span>Ads creation</li>
+          </ul>
+        </article>
+
+        <article class="roadmap-card roadmap-next roadmap-industry-card">
+          <div class="roadmap-card-top">
+            <div>
+              <span class="roadmap-kicker">ON THE ROADMAP</span>
+              <h3>More industries</h3>
+            </div>
+            <span class="roadmap-status coming"><span class="status-dot"></span>Coming soon</span>
+          </div>
+          <p class="roadmap-card-intro">Salons, retail, services, and more are on the roadmap as CloudBotServices expands automation beyond food businesses.</p>
+          <ul class="roadmap-list">
+            <li><span class="roadmap-icon">→</span>Salons</li>
+            <li><span class="roadmap-icon">→</span>Retail</li>
+            <li><span class="roadmap-icon">→</span>Services</li>
+          </ul>
+          <a class="roadmap-card-link" href="../Login page/login.html">Register now for early access <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <div class="roadmap-note">
+        <span class="roadmap-note-icon">i</span>
+        <p><strong>Roadmap note:</strong> Planned features can change as we learn from customers. "Coming soon" means planned, not currently available or included in existing plan promises.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="fade-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Pricing</div>
+        <div class="pricing-heading-row"><h2>Every plan gets the core toolkit</h2><span class="fee-badge">✓ No hidden fees</span></div>
+        <p>Orders, payments, and human handoff are included from day one — upgrades are about scale, not unlocking basics. Start with a 3-day free trial.</p>
+        <p style="font-size:0.88rem;color:var(--sub);margin-top:8px;">
+          <strong>Currently optimised for food businesses.</strong> Other industries can still sign up and explore the dashboard while we build automation for them.
+        </p>
+        <p class="region-note" id="regionNote" hidden>
+  Billing isn't available in your region yet.
+  <a href="#region-interest" data-action="region-interest">Tell us where you are</a>
+  and we'll let you know the moment we launch there.
+</p>
+      </div>
+
+      <div class="trial-banner" id="trialBanner" role="banner" aria-label="Free trial offer">
+        <span class="trial-banner-icon">⚡</span>
+        <span class="trial-banner-text"><strong>Start free:</strong> 3-day trial with full Growth features. No credit card required.</span>
+        <a href="../Login page/login.html" class="btn btn-primary trial-banner-btn">Start free trial →</a>
+      </div>
+
+      <p class="pricing-note"><strong>Available channels</strong> — Telegram &amp; BubbleChat. WhatsApp is in beta access.</p>
+
+      <div class="billing-toggle" role="tablist" aria-label="Billing period">
+        <button class="billing-tab is-active" id="billMonthly" data-billing="monthly" role="tab" aria-selected="true">Monthly</button>
+        <button class="billing-tab" id="billYearly" data-billing="yearly" role="tab" aria-selected="false">Yearly <span class="save-tag">Save 20%</span></button>
+      </div>
+
+      <div class="pricing-grid pricing-grid-compact" id="pricingGrid" aria-busy="true">
+  <div class="pricing-loading" id="pricingLoading">Loading plans…</div>
+</div>
+
+      <div class="pricing-cta-row">
+<div class="pricing-cta-card" id="paygCard">
+  <div class="pricing-cta-tag mono">PAY-AS-YOU-GO</div>
+  <div class="pricing-cta-title">Not ready for a subscription?</div>
+  <p>Only pay for what you use — from just <strong id="paygPrice">calculating…</strong>, with no monthly commitment.</p>
+  <button class="toggle-btn" id="paygToggleBtn" aria-expanded="false" aria-controls="paygExpandWrap">
+    <span id="paygToggleLabel">See pay‑as‑you‑go pricing</span>
+    <span class="arrow" id="paygArrowIcon">→</span>
+  </button>
+  <div class="payg-expand-wrap" id="paygExpandWrap">
+    <div class="payg-expand-content">
+      <p class="intro"><strong>How PAYG works</strong> — you're charged per session (each message sent <em>or</em> received). No monthly commitment, cancel anytime.</p>
+      <div class="price-breakdown">
+        <div class="rate">calculating…</div>
+        <div class="examples"></div>
+      </div>
+      <div class="note">⏳ No monthly commitment. Only pay for what you use.</div>
+      <a href="../Login page/login.html" class="cta-payg" id="paygCta">Get started with PAYG <span class="arrow-symbol">→</span></a>
+      <div class="checkout-note">Secure checkout · no hidden fees</div>
+    </div>
+  </div>
+</div>
+        <div class="pricing-cta-card">
+          <div class="pricing-cta-tag mono">FOR LARGER TEAMS</div>
+          <div class="pricing-cta-title">Need something bigger than these plans?</div>
+          <p>If you run multiple locations, have a growing team, or need higher limits and a dedicated support contact, we'll put together a plan built around your business specifically.</p>
+          <button type="button" class="btn btn-ghost" id="talkToSalesBtn">Talk to our sales team →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proof" class="fade-section">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Why businesses automate</div><h2>Built to make business conversations simpler</h2><p>Practical automation tools that help businesses respond faster, handle repetitive conversations, and stay in control of customer interactions.</p></div>
+
+      <div class="testimonial-progress-wrap" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="4" aria-label="Business benefit progress">
+        <div class="testimonial-progress-track">
+          <div class="testimonial-progress-fill" id="testimonialProgressFill"></div>
+        </div>
+        <span class="testimonial-progress-label" id="testimonialProgressLabel">Benefit 1 of 4</span>
+      </div>
+
+      <div class="testimonial-carousel" id="testimonialCarousel" aria-label="Business automation benefits" role="region">
+        <div class="testimonial-track" id="testimonialTrack" aria-live="polite" aria-atomic="true">
+          <div class="testimonial-slide benefit-slide is-active" role="group" aria-label="Benefit 1 of 4" aria-current="step">
+            <div class="benefit-icon" aria-hidden="true">⚡</div>
+            <h3 class="benefit-title">Respond faster</h3>
+            <p class="benefit-description">Automate routine customer questions and replies so your business can respond quickly without manually handling every conversation.</p>
+          </div>
+          <div class="testimonial-slide benefit-slide" role="group" aria-label="Benefit 2 of 4" aria-current="false" aria-hidden="true">
+            <div class="benefit-icon" aria-hidden="true">🤖</div>
+            <h3 class="benefit-title">Automate repetitive conversations</h3>
+            <p class="benefit-description">Use configurable rules and AI-assisted automation for FAQs, customer requests, order flows, and other repetitive interactions.</p>
+          </div>
+          <div class="testimonial-slide benefit-slide" role="group" aria-label="Benefit 3 of 4" aria-current="false" aria-hidden="true">
+            <div class="benefit-icon" aria-hidden="true">🛒</div>
+            <h3 class="benefit-title">Keep customers moving</h3>
+            <p class="benefit-description">Guide customers through conversations, orders, payment links, and other supported workflows without unnecessary back-and-forth.</p>
+          </div>
+          <div class="testimonial-slide benefit-slide" role="group" aria-label="Benefit 4 of 4" aria-current="false" aria-hidden="true">
+            <div class="benefit-icon" aria-hidden="true">🎛️</div>
+            <h3 class="benefit-title">Stay in control</h3>
+            <p class="benefit-description">Monitor your automation, review activity, and hand conversations to a real person whenever human assistance is needed.</p>
+          </div>
+        </div>
+        <div class="testimonial-arrows">
+          <button class="carousel-arrow prev" id="prevBtn" aria-label="Previous benefit">‹</button>
+          <button class="carousel-arrow next" id="nextBtn" aria-label="Next benefit">›</button>
+        </div>
+        <button class="testimonial-play-toggle" id="testimonialPlayToggle" aria-label="Pause auto-play" title="Pause auto-advance">
+          <span id="testimonialPlayIconWrap">
+            <svg viewBox="0 0 24 24" id="testimonialPlaySvg" aria-hidden="true">
+              <polygon points="5,3 19,12 5,21" />
+            </svg>
+          </span>
+        </button>
+        <div class="testimonial-controls">
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button class="testimonial-view-all-btn" id="testimonialViewAllBtn" aria-expanded="false">
+            <span id="testimonialViewAllLabel">View all</span>
+            <span class="testimonial-view-all-icon" id="testimonialViewAllIcon">▼</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="testimonial-all-grid" id="testimonialAllGrid" hidden></div>
+    </div>
+  </section>
+
+  <section id="faq" class="fade-section">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">FAQ</div><h2>Common questions</h2></div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Which channels can I connect?</summary><p>Telegram and BubbleChat (our own web-based chat platform) are available today. WhatsApp is in beta access with a limited rollout to select businesses. Facebook, Messenger, and Instagram are planned for future releases.</p></details>
+        <details class="faq-item"><summary>Can I use my existing phone number?</summary><p>Yes — there's no need to switch to a new number. Connect the number your customers already message you on.</p></details>
+        <details class="faq-item"><summary>What payment providers are supported?</summary><p>CloudBotServices integrates with common payment providers to generate and verify payment links, so a customer can pay without ever leaving the conversation.</p></details>
+        <details class="faq-item"><summary>Can I take over conversations manually?</summary><p>Any conversation can be handed to a real person at any time, and handed back to the bot once you're done — you're always in control.</p></details>
+        <details class="faq-item"><summary>What happens after my trial ends?</summary><p>You'll be prompted to choose a paid plan. Nothing is charged automatically — your account simply pauses until you pick one.</p></details>
+        <details class="faq-item"><summary>Do I need any technical skills to set this up?</summary><p>No. Setup is built for non-technical business owners — most businesses are up and running within minutes.</p></details>
+        <details class="faq-item"><summary>Can I cancel anytime?</summary><p>No — every plan is month-to-month, with no long-term contract required.</p></details>
+        <details class="faq-item"><summary>Will pricing differ based on my region?</summary><p>Pricing is shown in USD and adjusted for a small set of supported regions. If your region isn't one of them, you'll see standard US pricing.</p></details>
+        <details class="faq-item"><summary>Can I switch plans later?</summary><p>Yes — you can move up or down between plans at any time from your dashboard as your business needs change.</p></details>
+        <details class="faq-item"><summary>How do I report a bug or leave feedback?</summary><p>Use the feedback button in the corner of the screen at any time — it's the fastest way to reach us directly.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta fade-section">
+    <div class="wrap">
+      <h2>Stop answering the same questions every day. Let CloudBotServices do it for you.</h2>
+      <p>Start your 3-day free trial — no credit card required.</p>
+      <div class="hero-actions"><a href="../Login page/login.html" class="btn btn-primary" id="finalCta">Start free trial</a></div>
+    </div>
+  </section>
+
+<div class="links-section">
+  <div class="wrap">
+    <div class="links-column" data-accordion>
+      <h4 class="links-heading">Product</h4>
+      <button class="links-accordion-btn" aria-expanded="false" aria-controls="linksProduct">Product<span class="accordion-icon" aria-hidden="true">+</span></button>
+      <div class="links-wrapper" id="linksProduct">
+        <div class="links-inner">
+          <a href="#how-it-works">How it works</a>
+          <a href="#how-it-works">Get started</a>
+          <a href="#who-its-for">Who it's for</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#product-demo">Features</a>
+        </div>
+      </div>
+    </div>
+    <div class="links-column" data-accordion>
+      <h4 class="links-heading">Company</h4>
+      <button class="links-accordion-btn" aria-expanded="false" aria-controls="linksCompany">Company<span class="accordion-icon" aria-hidden="true">+</span></button>
+      <div class="links-wrapper" id="linksCompany">
+        <div class="links-inner">
+          <a href="../About us page/About-Us.html">About us</a>
+          <a href="#contact" id="openContactModal">Contact us</a>
+        </div>
+      </div>
+    </div>
+    <div class="links-column" data-accordion>
+      <h4 class="links-heading">Support</h4>
+      <button class="links-accordion-btn" aria-expanded="false" aria-controls="linksSupport">Support<span class="accordion-icon" aria-hidden="true">+</span></button>
+      <div class="links-wrapper" id="linksSupport">
+        <div class="links-inner">
+          <a href="../Privacy Policy page/Privacy-Policy.html">Privacy Policy</a>
+          <a href="../Terms of Service page/Terms-of-Service.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div class="links-column" data-accordion>
+      <h4 class="links-heading">Connect</h4>
+      <button class="links-accordion-btn" aria-expanded="false" aria-controls="linksConnect">Connect<span class="accordion-icon" aria-hidden="true">+</span></button>
+      <div class="links-wrapper" id="linksConnect">
+        <div class="links-inner">
+          <a href="https://tiktok.com/@cloudbotservices_cbs" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="https://instagram.com/cloudbotservices_cbs" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://linkedin.com/company/cloudbotservices_cbs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <footer>
+    <div class="wrap">
+      <div class="copyright mono">© <span id="currentYear">2026</span> CloudBotServices. All rights reserved.</div>
+      <div class="built-with">Built with Care</div>
+      <div class="secured-by mono">
+        <svg class="secured-by-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        Secured by WebShield
+      </div>
+    </div>
+  </footer>
+
+<div class="floating-controls" role="group" aria-label="Page controls">
+
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <button class="floating-feedback-toggle" id="feedbackToggleBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="feedbackPanel" aria-label="Report an issue or send feedback">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="fft-label">Feedback</span>
+  </button>
+
+  <button class="floating-theme-toggle" id="themeToggleFloating" aria-label="Toggle theme, currently light" aria-pressed="false">
+    <div class="ftt-icons">
+      <svg class="ftt-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4"/>
+        <line x1="12" y1="1.5" x2="12" y2="4"/>
+        <line x1="12" y1="20" x2="12" y2="22.5"/>
+        <line x1="4" y1="12" x2="1.5" y2="12"/>
+        <line x1="22.5" y1="12" x2="20" y2="12"/>
+        <line x1="5.1" y1="5.1" x2="3.4" y2="3.4"/>
+        <line x1="20.6" y1="20.6" x2="18.9" y2="18.9"/>
+        <line x1="5.1" y1="18.9" x2="3.4" y2="20.6"/>
+        <line x1="20.6" y1="3.4" x2="18.9" y2="5.1"/>
+      </svg>
+      <svg class="ftt-moon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.5 15.2A9 9 0 0 1 8.8 3.5a9 9 0 1 0 11.7 11.7z"/>
+      </svg>
+    </div>
+    <span class="ftt-label" id="themeLabel">Light</span>
+  </button>
+
+</div>
+
+<div class="feedback-panel" id="feedbackPanel" role="dialog" aria-modal="false" aria-labelledby="feedbackPanelTitle" hidden>
+  <div class="feedback-panel-head">
+    <h3 id="feedbackPanelTitle">Report an issue or share feedback</h3>
+    <button type="button" class="feedback-panel-close" id="feedbackPanelClose" aria-label="Close feedback panel">✕</button>
+  </div>
+  <form id="feedbackForm" novalidate>
+    <div class="feedback-type-row" role="radiogroup" aria-label="Feedback type">
+      <button type="button" class="feedback-type-btn is-active" data-feedback-type="issue" aria-pressed="true">🐞 Report an issue</button>
+      <button type="button" class="feedback-type-btn" data-feedback-type="suggestion" aria-pressed="false">💡 Suggestion</button>
+    </div>
+    <label class="feedback-field-label" for="feedbackMessage">What's going on?</label>
+    <textarea id="feedbackMessage" name="message" rows="4" maxlength="1000" required placeholder="Tell us what happened or what you'd like to see…"></textarea>
+    <label class="feedback-field-label" for="feedbackEmail">Email (optional — if you'd like a reply)</label>
+    <input type="email" id="feedbackEmail" name="email" placeholder="you@business.com" autocomplete="email">
+    <button type="submit" class="btn btn-primary feedback-submit-btn" id="feedbackSubmitBtn">Send feedback</button>
+    <div class="feedback-status" id="feedbackStatus" role="status" aria-live="polite"></div>
+  </form>
+</div>
+
+<div id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <script>
+    (function () {
+      var signatures = [
+        'sponsor this project', 'open collective', 'ko-fi', 'wechat pay',
+        'user agent', 'pixel ratio', 'browser android', 'eruda'
+      ];
+
+      function score(text) {
+        var normalized = String(text || '').toLowerCase().replace(/\s+/g, ' ');
+        var n = 0;
+        for (var i = 0; i < signatures.length; i++) {
+          if (normalized.indexOf(signatures[i]) !== -1) n++;
+        }
+        return n;
+      }
+
+      function isProtected(node) {
+        if (!node || node.nodeType !== 1) return true;
+        if (node.id === 'main-content' || node.id === 'pageLoader' || node.id === 'contact-modal' || node.id === 'salesOverlay') return true;
+        if (node.tagName === 'NAV' || node.tagName === 'MAIN' || node.tagName === 'FOOTER' || node.tagName === 'SCRIPT' || node.tagName === 'STYLE') return true;
+        if (node.classList && (node.classList.contains('floating-controls') || node.classList.contains('feedback-panel') || node.classList.contains('sticky-cta') || node.classList.contains('sales-overlay') || node.classList.contains('modal-overlay'))) return true;
+        return false;
+      }
+
+      function clean() {
+        var eruda = document.getElementById('eruda');
+        if (eruda && eruda.parentNode) eruda.parentNode.removeChild(eruda);
+        document.querySelectorAll('.eruda-container, .eruda-dev-tools').forEach(function (node) {
+          if (node && node.parentNode) node.parentNode.removeChild(node);
+        });
+
+        var nav = document.querySelector('body > nav');
+        var main = document.getElementById('main-content');
+        if (nav && main && nav.parentNode === main.parentNode) {
+          var node = nav.nextElementSibling;
+          while (node && node !== main) {
+            var next = node.nextElementSibling;
+            if (!isProtected(node) && score((node.textContent || '') + ' ' + (node.className || '') + ' ' + (node.id || '')) >= 1) {
+              node.parentNode.removeChild(node);
+            }
+            node = next;
+          }
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', clean);
+      } else {
+        clean();
+      }
+      if (window.MutationObserver && document.documentElement) {
+        var observer = new MutationObserver(function () { clean(); });
+        observer.observe(document.documentElement, { childList: true, subtree: true });
+        window.setTimeout(function () { observer.disconnect(); }, 6000);
+      }
+    })();
+  </script>
+
+  <script>
+    window.setTimeout(function () {
+      document.body.classList.remove('page-loading');
+      var loader = document.getElementById('pageLoader');
+      if (loader) {
+        loader.classList.add('is-hidden');
+        window.setTimeout(function () { if (loader.parentNode) loader.remove(); }, 450);
+      }
+    }, 3000);
+  </script>
+  <script src="Script.js" defer></script>
+
+<div aria-hidden="true" class="sales-overlay" id="salesOverlay">
+  <div class="sales-backdrop" data-sales-close></div>
+  <div class="sales-dialog" role="dialog" aria-modal="true" aria-labelledby="salesHeading">
+    <div class="sales-header">
+      <div>
+        <h2 id="salesHeading">Talk to sales</h2>
+        <p>Tell us about your organisation and we’ll get back to you shortly.</p>
+      </div>
+      <button aria-label="Close sales form" class="feedback-close sales-close" data-sales-close type="button">×</button>
+    </div>
+    <form id="salesForm" class="feedback-form sales-form" novalidate>
+      <div class="feedback-field">
+        <label for="salesName">Full name</label>
+        <input id="salesName" name="name" type="text" autocomplete="name" placeholder="Jane Doe" maxlength="120" required>
+        <div class="feedback-error" id="salesNameError" role="alert"></div>
+      </div>
+      <div class="feedback-field">
+        <label for="salesEmail">Work email</label>
+        <input id="salesEmail" name="email" type="email" autocomplete="email" placeholder="you@company.com" maxlength="254" required>
+        <div class="feedback-error" id="salesEmailError" role="alert"></div>
+      </div>
+      <div class="feedback-field">
+        <label for="salesCompany">Company <span>(optional)</span></label>
+        <input id="salesCompany" name="company" type="text" autocomplete="organization" placeholder="Acme Inc" maxlength="160">
+      </div>
+      <div class="feedback-field">
+        <label for="salesMessageField">How can we help?</label>
+        <textarea id="salesMessageField" name="message" maxlength="2000" placeholder="Tell us about your team size, required features, or any specific needs…" required></textarea>
+        <div class="feedback-error" id="salesMessageError" role="alert"></div>
+      </div>
+      <button class="btn btn-primary feedback-submit" id="salesSubmit" type="submit">
+        <span class="feedback-submit-label">Send request</span>
+      </button>
+      <div class="feedback-form-status" id="salesFormStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+
+<div id="contact-modal" class="modal-overlay" aria-hidden="true">
+  <div class="modal-backdrop" data-contact-close></div>
+  <div class="modal-card sales-dialog" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="sales-header">
+      <div>
+        <h2 id="contact-modal-title">Contact Support</h2>
+        <p>Send a message and we’ll get back to you shortly.</p>
+      </div>
+      <button type="button" class="sales-close modal-close" id="close-contact-modal" data-contact-close aria-label="Close contact form">&times;</button>
+    </div>
+    <form id="contact-form" class="sales-form" novalidate>
+      <div class="feedback-field">
+        <label for="contact-name">Full Name</label>
+        <input type="text" id="contact-name" name="name" required placeholder="Jane Doe" maxlength="120" autocomplete="name" />
+        <div class="feedback-error" id="contactNameError" role="alert"></div>
+      </div>
+      <div class="feedback-field">
+        <label for="contact-email">Email Address</label>
+        <input type="email" id="contact-email" name="email" required placeholder="jane@example.com" maxlength="254" autocomplete="email" />
+        <div class="feedback-error" id="contactEmailError" role="alert"></div>
+      </div>
+      <div class="feedback-field">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="4" required placeholder="How can we help?" maxlength="2000"></textarea>
+        <div class="feedback-error" id="contactMessageError" role="alert"></div>
+      </div>
+      <button type="submit" class="btn btn-primary feedback-submit" id="contactSubmit">
+        <span class="feedback-submit-label">Send Message</span>
+      </button>
+      <div class="feedback-form-status" id="contactFormStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+
+<div id="category-interest-modal" class="modal-overlay" aria-hidden="true">
+  <div class="modal-backdrop" data-category-close></div>
+  <div class="modal-card sales-dialog" role="dialog" aria-modal="true" aria-labelledby="category-interest-title">
+    <div class="sales-header">
+      <div>
+        <h2 id="category-interest-title">Can't find your business category?</h2>
+        <p>Tell us what you run. We’ll notify you when automation for that category is ready.</p>
+      </div>
+      <button type="button" class="sales-close modal-close" id="close-category-interest-modal" data-category-close aria-label="Close category interest form">&times;</button>
+    </div>
+    <form id="category-interest-form" class="sales-form" novalidate>
+      <div class="feedback-field">
+        <label for="category-interest-category">Business category</label>
+        <input type="text" id="category-interest-category" name="category" required placeholder="e.g. Pharmacy, Salon, Auto repair" maxlength="120" />
+        <div class="feedback-error" id="categoryInterestCategoryError" role="alert"></div>
+      </div>
+      <div class="feedback-field">
+        <label for="category-interest-name">Full Name</label>
+        <input type="text" id="category-interest-name" name="name" required placeholder="Jane Doe" maxlength="120" autocomplete="name" />
+        <div class="feedback-error" id="categoryInterestNameError" role="alert"></div>
+      </div>
+      <div class="feedback-field">
+        <label for="category-interest-email">Email Address</label>
+        <input type="email" id="category-interest-email" name="email" required placeholder="jane@example.com" maxlength="254" autocomplete="email" />
+        <div class="feedback-error" id="categoryInterestEmailError" role="alert"></div>
+      </div>
+      <div class="feedback-field">
+        <label for="category-interest-message">Anything else? <span>(optional)</span></label>
+        <textarea id="category-interest-message" name="message" rows="3" placeholder="Tell us about your business or the workflows you need…" maxlength="2000"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary feedback-submit" id="categoryInterestSubmit">
+        <span class="feedback-submit-label">Notify me</span>
+      </button>
+      <div class="feedback-form-status" id="categoryInterestFormStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
